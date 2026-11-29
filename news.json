@@ -1,11 +1,11 @@
 {
-  "generated_at": 1795884613.108808,
+  "generated_at": 1795914847.2211418,
   "articles": [
     {
       "title": "Booba Ransomware Attack on Water Plant Reveals Monitoring Blind Spot",
       "source": "Security Affairs",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHZLMzk1bm5IbWlZSFMybUpkdzJnZ0FQSlJOb3dyOU1vN21wd2RqamZzd3NjaXc5SF9qNjBkM1ZBQzgyVHR2b1E0Qjc0VHlET0VRN3ZFazdOY1NqYjNsTE9ZY3hiX2ZXYjY0X2NFeEtfRlN5b2dMN3RrNFJybU1rcEZJMWZYR2JMTThlREFvWVlYclNJdmhBUmp6OFVWazdxYWhsUzBEMTNHTmxicy00Wl9UTUVKVHMwWDdyMNIBwgFBVV95cUxNb3NvN0NSVGVHX0hTNVlBZGlkak5KR0lQSFlpMnVMc1gxVWFZLXFqWlFoRlBhclpEaWVPbWtLaW54eFJvWUU0YjhCaFlHSVpNUUdoc0Q1RndJSFZncUUzaEZORG5QR2JvTWFobnZlX3otR0ZWcmhQcy1UVm85cFNnSTByZjEtQ2E5Y1NlT1pRcjZHWlpjcVhJMGh6R1RjeUNqWXYyNVdra25ESzBsRlcwZjR0VGoxbUc2Q2QtZkZXMXNqQQ?oc=5",
-      "pub_ts": 1795864644.0
+      "pub_ts": 1795867762.0
     },
     {
       "title": "Booba ransomware spreads from US water treatment plant to local government network, exposing IT/OT network security gap",
@@ -32,6 +32,12 @@
       "pub_ts": 1794988800.0
     },
     {
+      "title": "Winnsboro issues emergency water shutdown due to main breach",
+      "source": "KNOE",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORllGUWhrdmhaWVNuNUI2TkotemFiX0JSWk9sV0RCaWZIVFA0YjBNOXlWbU4yUXVRNzc0YjAzRWdaUjhMRTk3YzJlc1l1MkFMcmpSZEpwWThCUmloRDFhdFdYUDJ4bEJYTDlVOTlYT1FEVnlwaTFHSVBZZldLd0RCOWs4MEdMNThpTUZ4aVNqMURVWXRq?oc=5",
+      "pub_ts": 1794556800.0
+    },
+    {
       "title": "Water System Cyberattacks Hit 12 US States [2026]",
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBndU0xOVhWdHlWTnZrcGFOV3JScEVtajRKa2t3WTBLOWZxakZ0MWdIWnYwVlNWSnktWWYxcHVQQlV6RGFEam5pUDNvXzZhMXZsQmNJa3ZVY0VpMDI0NlRIOWdMRmc0VV80RTAwZ3Y1ejZTU3hyU0M0RA?oc=5",
@@ -42,12 +48,6 @@
       "source": "Insight News",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMEdJODFBZWR5cmEtRW1QdkZReTBxVHhPeDl3aW96M2JYa3lBWFdBczk2TDJVa2NLcUJBcnRPeGhXdW1QQ2ROYzRMTVBhd1FJRVJUa2ZyLVJRbWNPdnJBX2ZsNUdpQjZPc1JaZTNLdGxzM2FKT3picnFwUFlhbTRsMWZ0MlUtTUJ2eUI0dlBTYnNOQU5ocnprS3FGVEQ3VlJCbjhKUldLSFFUa2FqMnZVU0FMZEZHQ3ROMEFQMDZkblpIN2s?oc=5",
       "pub_ts": 1792220400.0
-    },
-    {
-      "title": "Protecting California\u2019s Water from Cyberattacks",
-      "source": "Public Policy Institute of California",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PTmJsVnhBWXdHVzZLazBhTEttZWRPTjNMbjJfb1Zvel81a3RLZDRVaW54RE5pZHJFN0FTd1lNa1EtSXFZc3BRUk9wcFZfeVYxNVQ5bTBxRFdNcVk3TXY3YVhWMS13YmZJRE5mTGY1WXNUTUloZXhIZnQ3UUdEQQ?oc=5",
-      "pub_ts": 1791183600.0
     }
   ]
 }
