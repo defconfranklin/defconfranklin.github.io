@@ -1,17 +1,11 @@
 {
-  "generated_at": 1796379284.870625,
+  "generated_at": 1796417092.6429842,
   "articles": [
     {
       "title": "2 New Jersey municipal water systems targeted in cyberattacks",
       "source": "ABC News",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVplRHF2Q2JkdmtpZHpTbUZFMlhPXzYyLURsVW9mbE03d0IxcThQNWl3Nkh0VHoxSDMtaDkxdmRpRlA5XzhjbG1WSnJjaG9Sbi01YjVhVFpueUY4Wnk1TFlIWGxaNFpOak5hOUdDWDlHOWF0U19WOXhtUlhRZU41UThaLTdTX3U2VVhhNXpRMzFrUDRwQnhTang5bUZxRktad2fSAacBQVVfeXFMUE1reGhLS3gtazQ0QmdvUHdreWxnZktXLTlvbE5TVzR6OEpzUXJzN2dVUzdnTXpNRHdaUGZGX0F4WWp4Qm05RS0zNUxwejJXa1VhTnh5OVBBQTN2UGRKWmowMm84bmhxSW0tdVVQVUlkd1lPX2tsakFvWDdjWmJnX3BxQlp2RHp3YjJrUFY0QW8tN3F3cTZwM3FWMXAxY2ZHc3l2T2lZbVE?oc=5",
       "pub_ts": 1796371909.0
-    },
-    {
-      "title": "At least 12 states face cyberattacks on their water systems, sources say",
-      "source": "ABC News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWtBaEpyZlBiQmtRT25NRWJ0RnNOSmdNVDN0V2hSdG9nSFV5OUhfUzh4ZnJNU3F6eXZhUy1EM2ZTU2pmYlpHUGxYeEhhTWFtSElTMTFtamlLZGFyeEJJVk41V1pLUEQtQXZpNGtoUGprX3FNMkl3S3FwbUthVkVjOXJ6eVVpM3hDckpnclZJeXpiamdaMXfSAZsBQVVfeXFMT01wLUJCeTF5MXpBRWh1UXg5SFlhUDdRYmZYVFVkcjI5bVltdEh5TlkwV1FMLV91REt5djJSeUxNb3A4ZXJuVWhrZGNlSWxRTmpQbHFldm1TYk41dGdvT0FuQTBHbE96bENKaDRWWWc1QUxEV0xlM0ZQT05aakZ1MnNIbG9feTZnUUp3SVJPVVdNaWJnZVNDZlVtUEE?oc=5",
-      "pub_ts": 1796276744.0
     },
     {
       "title": "Cybersecurity News: Canada AI breach, Iran targets US water, Ghana banks disrupted",
@@ -26,9 +20,21 @@
       "pub_ts": 1796051647.0
     },
     {
+      "title": "How To Prepare for Future Cyberattacks on Critical Infrastructure",
+      "source": "Carleton University",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUU5YTlIM05tcWtDOEFZdDF5SHdETmFWWWF6RXpTZUMwRVdfSUlHemhZTWt0c1BWdi1nUVNQS1pLNEZLa1lIanpoQkktTHl4bGltYjFGSTNKWmVITDg1eUxpelJkanZuN3dsUzB6YTlIRXFheEpKY05ZNFo5alFrQQ?oc=5",
+      "pub_ts": 1795507200.0
+    },
+    {
       "title": "Water supply hack warning: FBI says threats are rising",
       "source": "The Hill",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbjVXclhVbUVPbjJjZXgxelJOLTg4WFU4LTdlOTBQUkZGU3ZGUDg5enVrMUREdUNfbmxWdl9qTGNYdEg2VnU3UzZDdVB0X3JoTXZOZ0NJWnJIMWxNYWdsSGdMamY0ekYyWFNCaXZjVXJ6TVhQblVzSDcza0daNW9fZ2xNOXdNcXBUNU8taWoyeEVHOUVzV1ZqbzVXR2kwd9IBowFBVV95cUxNUEswOWMzd19LTjJBR3hnY2FFamUyVUlMUENCUGpiYWthTnhsWnp2em45RGpwTk5sR294QnEyTVVtU01BZWRJUnpXMDRfSER0bkNtcnBOYWZsQmFkX3Mxc1NvWG5KR2U4Y3FWNWM5TWZIMkxmUndaVUhjRnQ3a2tRMWZnVjVyeE52bnhBZFN6dTJQV2ZXeEx6NmpweXNEd0hVT2dZ?oc=5",
+      "pub_ts": 1795420800.0
+    },
+    {
+      "title": "How to Plan for an A.I. Emergency, or Any Calamity",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9URXYwNlFGREJTQ1I4eTZ5U3U3NXByVFgxNE41UmZmVkZLVmtmMU1VWlRDeFdPYmxPQXJzenRJZHYteUp3Vkd3cUtzWVh2TXJROTlfckhxQ1ZhYmwwNXVRSDltZE53WHVKRk5mc0o3T0wyeWZP?oc=5",
       "pub_ts": 1795420800.0
     },
     {
@@ -42,12 +48,6 @@
       "source": "WaterWorld",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPckVBVFlHOHMtdEdoOGNfVEJjRjM2aGpmeFN4RXdGT2xXOW9GWlNvUFFpNXRYNFdoM3NLUEFXNlY4MjZTN0NTRVJoemZvWUM5VHRLTUtWVzR0Y1RNbWFLQy1FeG9zTUhsSEgyRnpZTVpKQTdlVGMtT2ZYM0dhX0RZOW5QTEFybWRmV1JSSTQtM01XM0U4T3YzMjhWakxkWTZPYUJkZG9feGdGTThNb1M5Q2NxUlZNZVpINDhEN1NCdzFSWEc5?oc=5",
       "pub_ts": 1794902400.0
-    },
-    {
-      "title": "Water System Cyberattacks Hit 12 US States [2026]",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBndU0xOVhWdHlWTnZrcGFOV3JScEVtajRKa2t3WTBLOWZxakZ0MWdIWnYwVlNWSnktWWYxcHVQQlV6RGFEam5pUDNvXzZhMXZsQmNJa3ZVY0VpMDI0NlRIOWdMRmc0VV80RTAwZ3Y1ejZTU3hyU0M0RA?oc=5",
-      "pub_ts": 1792306800.0
     }
   ]
 }
