@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796490559.8017173,
+  "generated_at": 1796521181.1704555,
   "articles": [
     {
       "title": "WSD reports breach affecting 1,400 corporate accounts",
@@ -8,10 +8,22 @@
       "pub_ts": 1796486055.0
     },
     {
+      "title": "Water Supplies Department Cyberattack Hits 1,400 Corporate Users",
+      "source": "TVB",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVlZYbjItSHhhUFEtZVY4LUYzSjd1SlhncUFJQ0R3bU5iR3VDbEc1S3lHdXN2V2s1VXNabXRRRDY0aUpJRVBPNEo3ZHgzaEloUVYwMGxjUk8xUTdoLXZseU1OUm41NXAyMjBQV1RSZHNFUHEwQkpvUC1YYllZeUctNTE3NkgxOW5ESnV2N1BIc0Y2QQ?oc=5",
+      "pub_ts": 1796480880.0
+    },
+    {
       "title": "At least 12 states face cyberattacks on their water systems, sources say",
       "source": "ABC News",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWtBaEpyZlBiQmtRT25NRWJ0RnNOSmdNVDN0V2hSdG9nSFV5OUhfUzh4ZnJNU3F6eXZhUy1EM2ZTU2pmYlpHUGxYeEhhTWFtSElTMTFtamlLZGFyeEJJVk41V1pLUEQtQXZpNGtoUGprX3FNMkl3S3FwbUthVkVjOXJ6eVVpM3hDckpnclZJeXpiamdaMXfSAZsBQVVfeXFMT01wLUJCeTF5MXpBRWh1UXg5SFlhUDdRYmZYVFVkcjI5bVltdEh5TlkwV1FMLV91REt5djJSeUxNb3A4ZXJuVWhrZGNlSWxRTmpQbHFldm1TYk41dGdvT0FuQTBHbE96bENKaDRWWWc1QUxEV0xlM0ZQT05aakZ1MnNIbG9feTZnUUp3SVJPVVdNaWJnZVNDZlVtUEE?oc=5",
-      "pub_ts": 1796364469.0
+      "pub_ts": 1796394484.0
+    },
+    {
+      "title": "2 New Jersey municipal water systems targeted in cyberattacks",
+      "source": "ABC News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVplRHF2Q2JkdmtpZHpTbUZFMlhPXzYyLURsVW9mbE03d0IxcThQNWl3Nkh0VHoxSDMtaDkxdmRpRlA5XzhjbG1WSnJjaG9Sbi01YjVhVFpueUY4Wnk1TFlIWGxaNFpOak5hOUdDWDlHOWF0U19WOXhtUlhRZU41UThaLTdTX3U2VVhhNXpRMzFrUDRwQnhTang5bUZxRktad2fSAacBQVVfeXFMUE1reGhLS3gtazQ0QmdvUHdreWxnZktXLTlvbE5TVzR6OEpzUXJzN2dVUzdnTXpNRHdaUGZGX0F4WWp4Qm05RS0zNUxwejJXa1VhTnh5OVBBQTN2UGRKWmowMm84bmhxSW0tdVVQVUlkd1lPX2tsakFvWDdjWmJnX3BxQlp2RHp3YjJrUFY0QW8tN3F3cTZwM3FWMXAxY2ZHc3l2T2lZbVE?oc=5",
+      "pub_ts": 1796394382.0
     },
     {
       "title": "Cybersecurity News: Canada AI breach, Iran targets US water, Ghana banks disrupted",
@@ -32,22 +44,10 @@
       "pub_ts": 1794902400.0
     },
     {
-      "title": "Water System Cyberattacks Hit 12 US States [2026]",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBndU0xOVhWdHlWTnZrcGFOV3JScEVtajRKa2t3WTBLOWZxakZ0MWdIWnYwVlNWSnktWWYxcHVQQlV6RGFEam5pUDNvXzZhMXZsQmNJa3ZVY0VpMDI0NlRIOWdMRmc0VV80RTAwZ3Y1ejZTU3hyU0M0RA?oc=5",
-      "pub_ts": 1792306800.0
-    },
-    {
       "title": "Protecting California\u2019s Water from Cyberattacks",
       "source": "Public Policy Institute of California",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PTmJsVnhBWXdHVzZLazBhTEttZWRPTjNMbjJfb1Zvel81a3RLZDRVaW54RE5pZHJFN0FTd1lNa1EtSXFZc3BRUk9wcFZfeVYxNVQ5bTBxRFdNcVk3TXY3YVhWMS13YmZJRE5mTGY1WXNUTUloZXhIZnQ3UUdEQQ?oc=5",
       "pub_ts": 1791183600.0
-    },
-    {
-      "title": "Cyber Threats Put Water Systems at Risk",
-      "source": "The Pew Charitable Trusts",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjZiaVFkRWxsZUpQYUJFdnZWd09KcUF5bFBuejllUjVqel9Sb2dER1k0UjJlb1hfa3BYYmE2NUVNamlSWUtRbDZ0cFFQRFczcHBwX3M4akUtRUY2LVExLTBNcFdWdEg3dlZ5M09kYUU4OHZqN09mbDV1VW1hZ3h1TUdlX0xUOFV4aXpxMXpyTDUxVXYwVnNibFp5TXdtUWZiUGRQaVh4UQ?oc=5",
-      "pub_ts": 1790060400.0
     }
   ]
 }
