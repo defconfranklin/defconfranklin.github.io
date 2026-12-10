@@ -1,6 +1,12 @@
 {
-  "generated_at": 1796871387.9816148,
+  "generated_at": 1796931372.776037,
   "articles": [
+    {
+      "title": "Portugal hit by cyberattacks targeting Justice Ministry and largest water utility",
+      "source": "Escudo Digital",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ1IxclplMTF6c01ObVdsRDhsTmt2Y3FMSy1wRU5BaXBVd0dLTDRjSXFMSEpiMlFxU3A3dkNyMnJtTTJoRE40eUJ6Q2lSY0NsMmRhTjRhOTdLaWxFSE5PSjFVZ2l4U3RJWldreTdwV1ExaGlqYUNjMktTMVpYclNCTHgxczdCOGhMcmlVTkRjaWFlNmNJQXhicjFjNTVtVWJQWEpZTENvQkdfdVNqTEk5aXZjSGxubnl5N283cVRiVmd1Z1lvREVJZ3U2SDFCdw?oc=5",
+      "pub_ts": 1796879701.0
+    },
     {
       "title": "Dragos Uncovers Global Reach of July Water System Cyberattacks",
       "source": "Demokratis.co.id",
@@ -11,6 +17,12 @@
       "title": "Hacks on water facilities more widespread than previously thought, new research finds",
       "source": "NPR",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGhzLXBQWWx1S285aWQzd3RPX2dueWNUaUpMb2ZkZzdwcFdIRFJUMEVwTXZyN2JsOEJBYVRhaEtWQmZ2blNnb0I1NHZLclB2aXpkaVRPZDJjX1JWMVJTMmV1T2w5amJlZ0tkY1ZFOEJ0eTlkWHhEZExMT3FZa2VpbFdVT1ZsMi1TeUE?oc=5",
+      "pub_ts": 1796821200.0
+    },
+    {
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "source": "WIRED",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd1FOWXo1cHZ1SnZLN09BYnBvWVdpZWRUWlNwR0JPM0x1NVRsQXQ0QXVyV2VyR0FUR2FSUUVDbkVoNE1CT00zUjdLZFRnUzVFQXpQWTN5WDhDRFBUS3RlWjNsWjQzVTVEMmNjS2lITHlmUVNCdEE5d0JjcmNveW5nNGk1NjJqUE1OYm5SYzhnaEJKVWwxeUE4NjE2Y2dTQ0hTVEEwd0hJS0tMS0FpbWZCOUFWcFpfckdTLWJn?oc=5",
       "pub_ts": 1796821200.0
     },
     {
@@ -26,28 +38,16 @@
       "pub_ts": 1795766400.0
     },
     {
-      "title": "Water System Cyberattacks Hit 12 US States [2026]",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBndU0xOVhWdHlWTnZrcGFOV3JScEVtajRKa2t3WTBLOWZxakZ0MWdIWnYwVlNWSnktWWYxcHVQQlV6RGFEam5pUDNvXzZhMXZsQmNJa3ZVY0VpMDI0NlRIOWdMRmc0VV80RTAwZ3Y1ejZTU3hyU0M0RA?oc=5",
-      "pub_ts": 1792297770.0
+      "title": "How To Prepare for Future Cyberattacks on Critical Infrastructure",
+      "source": "Carleton University",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUU5YTlIM05tcWtDOEFZdDF5SHdETmFWWWF6RXpTZUMwRVdfSUlHemhZTWt0c1BWdi1nUVNQS1pLNEZLa1lIanpoQkktTHl4bGltYjFGSTNKWmVITDg1eUxpelJkanZuN3dsUzB6YTlIRXFheEpKY05ZNFo5alFrQQ?oc=5",
+      "pub_ts": 1795507200.0
     },
     {
-      "title": "Cyber Incidents Put U.S. Water Infrastructure And Public Safety At Risk",
-      "source": "Cybercrime Magazine",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSXY0Wk41UEU4UEdQZlZtV21oU1Y0SC1FR0h2SXJtbzA2TGxiTnpwQWt4NmF5NVBjalNsOUprcVBmaTJaeFBxSzdaU2dmbnpncWFqcW1qclQxSDhHZlZ5MWVabUtxMzhnZjdhd2hDb2UzOUdBQk5CWlBMTkRqMGFwN2gzYVhSQmxtakRRWm40Q25VbWpod2ZvbGNYRDhfUVRUNEN3a1BtV2E?oc=5",
-      "pub_ts": 1791270000.0
-    },
-    {
-      "title": "Protecting California\u2019s Water from Cyberattacks",
-      "source": "Public Policy Institute of California",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PTmJsVnhBWXdHVzZLazBhTEttZWRPTjNMbjJfb1Zvel81a3RLZDRVaW54RE5pZHJFN0FTd1lNa1EtSXFZc3BRUk9wcFZfeVYxNVQ5bTBxRFdNcVk3TXY3YVhWMS13YmZJRE5mTGY1WXNUTUloZXhIZnQ3UUdEQQ?oc=5",
-      "pub_ts": 1791183600.0
-    },
-    {
-      "title": "Cyber Threats Put Water Systems at Risk",
-      "source": "The Pew Charitable Trusts",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjZiaVFkRWxsZUpQYUJFdnZWd09KcUF5bFBuejllUjVqel9Sb2dER1k0UjJlb1hfa3BYYmE2NUVNamlSWUtRbDZ0cFFQRFczcHBwX3M4akUtRUY2LVExLTBNcFdWdEg3dlZ5M09kYUU4OHZqN09mbDV1VW1hZ3h1TUdlX0xUOFV4aXpxMXpyTDUxVXYwVnNibFp5TXdtUWZiUGRQaVh4UQ?oc=5",
-      "pub_ts": 1790060400.0
+      "title": "How to Plan for an A.I. Emergency, or Any Calamity",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9URXYwNlFGREJTQ1I4eTZ5U3U3NXByVFgxNE41UmZmVkZLVmtmMU1VWlRDeFdPYmxPQXJzenRJZHYteUp3Vkd3cUtzWVh2TXJROTlfckhxQ1ZhYmwwNXVRSDltZE53WHVKRk5mc0o3T0wyeWZP?oc=5",
+      "pub_ts": 1795420800.0
     }
   ]
 }
