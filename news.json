@@ -1,5 +1,5 @@
 {
-  "generated_at": 1796931372.776037,
+  "generated_at": 1796983905.1837194,
   "articles": [
     {
       "title": "Portugal hit by cyberattacks targeting Justice Ministry and largest water utility",
@@ -26,6 +26,12 @@
       "pub_ts": 1796821200.0
     },
     {
+      "title": "Water System Cyberattacks Hit 12 US States [2026]",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBndU0xOVhWdHlWTnZrcGFOV3JScEVtajRKa2t3WTBLOWZxakZ0MWdIWnYwVlNWSnktWWYxcHVQQlV6RGFEam5pUDNvXzZhMXZsQmNJa3ZVY0VpMDI0NlRIOWdMRmc0VV80RTAwZ3Y1ejZTU3hyU0M0RA?oc=5",
+      "pub_ts": 1796716800.0
+    },
+    {
       "title": "US Water Hackers Target 100+ Exposed Entities [2026]",
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EczNqZ1R4OGRkU04wc3NwMVZlS0JJNXAtU1IxV2xwN3lpZVBNX1BLMVp4UzZOUW5hal94MlJQcHlPenV0TUJCZFowZUVFQ0VUbm95amkxTmVjVjhVdjA0RGZHX3F0bzA?oc=5",
@@ -42,12 +48,6 @@
       "source": "Carleton University",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUU5YTlIM05tcWtDOEFZdDF5SHdETmFWWWF6RXpTZUMwRVdfSUlHemhZTWt0c1BWdi1nUVNQS1pLNEZLa1lIanpoQkktTHl4bGltYjFGSTNKWmVITDg1eUxpelJkanZuN3dsUzB6YTlIRXFheEpKY05ZNFo5alFrQQ?oc=5",
       "pub_ts": 1795507200.0
-    },
-    {
-      "title": "How to Plan for an A.I. Emergency, or Any Calamity",
-      "source": "The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9URXYwNlFGREJTQ1I4eTZ5U3U3NXByVFgxNE41UmZmVkZLVmtmMU1VWlRDeFdPYmxPQXJzenRJZHYteUp3Vkd3cUtzWVh2TXJROTlfckhxQ1ZhYmwwNXVRSDltZE53WHVKRk5mc0o3T0wyeWZP?oc=5",
-      "pub_ts": 1795420800.0
     }
   ]
 }
