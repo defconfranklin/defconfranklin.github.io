@@ -1,17 +1,17 @@
 {
-  "generated_at": 1796983905.1837194,
+  "generated_at": 1797054553.822662,
   "articles": [
+    {
+      "title": "Mullock Cites Potential Iran Connection in Summer Cyberattac...",
+      "source": "Cape May County Herald",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRi1IREc3Sko2b0VQWGF3WGJsd3l1dDc3MmUyS3VIakUwaWxidUNkTVF4dmg1ZVdkVy1MVzh6SXMzczVQTHpSeDNaOXJ5WURVdzIteEJSOURkbGpYWFVYTE1FOUVfclNXUHVJdDZMZkxJX3pTT1NmSXdCVEhJVGJBcVR0aV9fRnlsNUtGMng3Qk1NekhLWlB4bmhkZUdqR0pnN1Y2QW9YY19zUVJFT05qNGI3V2JiQQ?oc=5",
+      "pub_ts": 1797048511.0
+    },
     {
       "title": "Portugal hit by cyberattacks targeting Justice Ministry and largest water utility",
       "source": "Escudo Digital",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ1IxclplMTF6c01ObVdsRDhsTmt2Y3FMSy1wRU5BaXBVd0dLTDRjSXFMSEpiMlFxU3A3dkNyMnJtTTJoRE40eUJ6Q2lSY0NsMmRhTjRhOTdLaWxFSE5PSjFVZ2l4U3RJWldreTdwV1ExaGlqYUNjMktTMVpYclNCTHgxczdCOGhMcmlVTkRjaWFlNmNJQXhicjFjNTVtVWJQWEpZTENvQkdfdVNqTEk5aXZjSGxubnl5N283cVRiVmd1Z1lvREVJZ3U2SDFCdw?oc=5",
       "pub_ts": 1796879701.0
-    },
-    {
-      "title": "Dragos Uncovers Global Reach of July Water System Cyberattacks",
-      "source": "Demokratis.co.id",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90VGxmYkJPM1lubWstVGtlRXE0UUM1LW5ab1loTy1ibzJiYkhSMFVVS3BJZEtkME52WkVQREc1Qkx3bVpITTNIM0NOWlNCd2JpVDRkMzc5N1FCd0NZUllsek0tSlMzbVBUOVczeQ?oc=5",
-      "pub_ts": 1796849820.0
     },
     {
       "title": "Hacks on water facilities more widespread than previously thought, new research finds",
@@ -26,12 +26,6 @@
       "pub_ts": 1796821200.0
     },
     {
-      "title": "Water System Cyberattacks Hit 12 US States [2026]",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBndU0xOVhWdHlWTnZrcGFOV3JScEVtajRKa2t3WTBLOWZxakZ0MWdIWnYwVlNWSnktWWYxcHVQQlV6RGFEam5pUDNvXzZhMXZsQmNJa3ZVY0VpMDI0NlRIOWdMRmc0VV80RTAwZ3Y1ejZTU3hyU0M0RA?oc=5",
-      "pub_ts": 1796716800.0
-    },
-    {
       "title": "US Water Hackers Target 100+ Exposed Entities [2026]",
       "source": "shattered.io",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EczNqZ1R4OGRkU04wc3NwMVZlS0JJNXAtU1IxV2xwN3lpZVBNX1BLMVp4UzZOUW5hal94MlJQcHlPenV0TUJCZFowZUVFQ0VUbm95amkxTmVjVjhVdjA0RGZHX3F0bzA?oc=5",
@@ -44,10 +38,16 @@
       "pub_ts": 1795766400.0
     },
     {
-      "title": "How To Prepare for Future Cyberattacks on Critical Infrastructure",
-      "source": "Carleton University",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUU5YTlIM05tcWtDOEFZdDF5SHdETmFWWWF6RXpTZUMwRVdfSUlHemhZTWt0c1BWdi1nUVNQS1pLNEZLa1lIanpoQkktTHl4bGltYjFGSTNKWmVITDg1eUxpelJkanZuN3dsUzB6YTlIRXFheEpKY05ZNFo5alFrQQ?oc=5",
-      "pub_ts": 1795507200.0
+      "title": "Water supply hack warning: FBI says threats are rising",
+      "source": "ABC27",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeEFneTNCQld5cDkwcGl4ZVp0V0ctRGpFMnZNSWN1emtweHZnX3ZLeTk3dHViellPNGtrMEdiQ19vU05wajJyS0ttM0NNSzBKam42QXJKRWFYQm9xQXJjTjlRS2dwVFFUUFZacmdLVEhKUnQ4aWh1T3plR1NNbGc1aGx6TVRtSkZ50gGOAUFVX3lxTE1GcF9DN0Vwa1BZQ2V2ZmlDM1hMU1RnY0VsV2VWN3BOYkpIdDF1SDYxNWRGWVppZ2xQNHVET21Td0VoNWhWZDY1X2RFY3ZIY0FGWEFYZzM3ZW93dGxxaG9jLU9XTGRjS1FsdnRpN29TOFFkSEFIS1dZSU40RThsY1NiVU5CR1plNUZIcnFJUGc?oc=5",
+      "pub_ts": 1795334400.0
+    },
+    {
+      "title": "Water System Cyberattacks Hit 12 US States [2026]",
+      "source": "shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBndU0xOVhWdHlWTnZrcGFOV3JScEVtajRKa2t3WTBLOWZxakZ0MWdIWnYwVlNWSnktWWYxcHVQQlV6RGFEam5pUDNvXzZhMXZsQmNJa3ZVY0VpMDI0NlRIOWdMRmc0VV80RTAwZ3Y1ejZTU3hyU0M0RA?oc=5",
+      "pub_ts": 1792297770.0
     }
   ]
 }
