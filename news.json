@@ -1,12 +1,6 @@
 {
-  "generated_at": 1797229425.3707275,
+  "generated_at": 1797310799.3211896,
   "articles": [
-    {
-      "title": "2 New Jersey municipal water systems targeted in cyberattacks",
-      "source": "ABC News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVplRHF2Q2JkdmtpZHpTbUZFMlhPXzYyLURsVW9mbE03d0IxcThQNWl3Nkh0VHoxSDMtaDkxdmRpRlA5XzhjbG1WSnJjaG9Sbi01YjVhVFpueUY4Wnk1TFlIWGxaNFpOak5hOUdDWDlHOWF0U19WOXhtUlhRZU41UThaLTdTX3U2VVhhNXpRMzFrUDRwQnhTang5bUZxRktad2fSAacBQVVfeXFMUE1reGhLS3gtazQ0QmdvUHdreWxnZktXLTlvbE5TVzR6OEpzUXJzN2dVUzdnTXpNRHdaUGZGX0F4WWp4Qm05RS0zNUxwejJXa1VhTnh5OVBBQTN2UGRKWmowMm84bmhxSW0tdVVQVUlkd1lPX2tsakFvWDdjWmJnX3BxQlp2RHp3YjJrUFY0QW8tN3F3cTZwM3FWMXAxY2ZHc3l2T2lZbVE?oc=5",
-      "pub_ts": 1797023558.0
-    },
     {
       "title": "Hacks on water facilities more widespread than previously thought, new research finds",
       "source": "NPR",
@@ -26,28 +20,34 @@
       "pub_ts": 1796716800.0
     },
     {
+      "title": "Cybersecurity News: Canada AI breach, Iran targets US water, Ghana banks disrupted",
+      "source": "CISO Series",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWER1ZEU2Q0wyUHpPelh1V2ZLOUNKRnVrdDZXM0Mxc3NYamRDYVpadXBwN0d5ZTZRSnlIZngzZGROQkxFd1MtY18yWWk5c3A1U3RkTDlCUU9qamlmYUJLY0FvczVDNmdiZTM2UTdld1lwNkVUbTY0bGtaWWdZWHBQc19ucGtEZnVSTGNUNFlmWTg1MWNHekF2Tmk1REplaVh5MkhfU1ZB?oc=5",
+      "pub_ts": 1796209200.0
+    },
+    {
       "title": "Booba ransomware spreads from US water treatment plant to local government network, exposing IT/OT network security gap",
       "source": "Industrial Cyber",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQjFPdVp4al9kUHZvSzB6S1hpMTZ4bGpQUlBDcEVZMkdYQm1jYXVYM1Ywdkk3SHBYblNBVEFieTVmNnhVVmhqVkFodTlkbUNiUEJzeENRX0o4ZVpEZ24xS2I0SWNUSXdsaG50UTAydkVTbDR2aUJna2x6OFhBVDRlVkMwaGJ5UUhITTg3QkQtRkFZZ3N5bVdYazJfVVRMRlRaUmIxa2hwYVJLV3VPNW9fdnF5MnR3TWZDWGhFOXJDTElDZjlDVDNwSGlDRE9jcVQ5bmRZUjROWmlfWnlQLVpGY1B4THNRc19HZTNrOE1DVGJkRk9R?oc=5",
       "pub_ts": 1795766400.0
     },
     {
+      "title": "The security of US water systems is even leakier than we thought",
+      "source": "The Register",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVG5Ednd2YnlySjdrQ29RdGFncjQ4cldlNE1xRlRjZ3pWX01yQVlzUnR6cnh4Z0ZPOFQyMlhnVlJqWkhNOEhuS0UzWmk2M05aOVhVc1F4WVZTTXVmZjRaMHJhWjdLNFJQSVBEaVplaE9GRDFQcTlmNlJXOFJnM1AxcUpKQlFHWGNrT3p4YkNGREVnVmF5WU9JR3B3a1NsSW8wUzFHXy1ieXQ1U0h3QUNTM2xOc3JuNDhlUkFUVg?oc=5",
+      "pub_ts": 1795593600.0
+    },
+    {
+      "title": "California city fears trespasser dropped \u2018unknown substance\u2019 into water storage tank",
+      "source": "Los Angeles Times",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSmp3a3pDTERYa1B0a2duaVpPZG9qVXlLT2pfcWstQ3JVTnVCOEM4aV82VndTVU9yR2xDckh4ZEx0NHpfQWtaWnNfRDVZTDlOS19UVjM0Zm1Pd2VJTmpMNnpMWTFxNFJ0VzFtZmloME1NaFluQldxNTVtbG1CcFNFY2NOSlEzTnVPelVVT08xX0N2cmlPY1BEOGNaVDhfUW9aY0pCUUZZUWY2emhqQkRSaFU3clZhUFYxaU03M2JIMzFmMzQ1ZnNKZw?oc=5",
+      "pub_ts": 1795507200.0
+    },
+    {
       "title": "How to Plan for an A.I. Emergency, or Any Calamity",
       "source": "The New York Times",
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9URXYwNlFGREJTQ1I4eTZ5U3U3NXByVFgxNE41UmZmVkZLVmtmMU1VWlRDeFdPYmxPQXJzenRJZHYteUp3Vkd3cUtzWVh2TXJROTlfckhxQ1ZhYmwwNXVRSDltZE53WHVKRk5mc0o3T0wyeWZP?oc=5",
       "pub_ts": 1795420800.0
-    },
-    {
-      "title": "First Flights, Then Banks: Is the U.S. Under a Coordinated Cyberattack?",
-      "source": "U.S. News & World Report",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUWJieGNoakpmeUVqbkNoRUdWeHRTR0xOY3paQ0hEVE1JcmNXcjgtY0I5bHZCbWtQOGkyRjNLU08xbXlrYVVKTDJIXzBFS2RpMmVnYVV5VU1KbGp5dGtyT0tLQUhnS0w5VzVMWlJfeEw5QTJlbFh6OVBzSUxnRU5qV1o0NzRSTDRJUG9Sc0xsOGNSUjQ1YnE0V1hweGRVbHJxdmZYUUZROUdvRU5CSEJ6UWVldlowcnFrSk9WamNXVlZISHVfMU02T1Jrck5mTXRoNnVsMXlVTQ?oc=5",
-      "pub_ts": 1794988800.0
-    },
-    {
-      "title": "Water System Cyberattacks Hit 12 US States [2026]",
-      "source": "shattered.io",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBndU0xOVhWdHlWTnZrcGFOV3JScEVtajRKa2t3WTBLOWZxakZ0MWdIWnYwVlNWSnktWWYxcHVQQlV6RGFEam5pUDNvXzZhMXZsQmNJa3ZVY0VpMDI0NlRIOWdMRmc0VV80RTAwZ3Y1ejZTU3hyU0M0RA?oc=5",
-      "pub_ts": 1792297770.0
     }
   ]
 }
