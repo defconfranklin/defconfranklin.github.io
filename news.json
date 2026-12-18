@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797539548.4775956,
+  "generated_at": 1797570778.9690034,
   "articles": [
     {
       "title": "Cyberattacks on US Energy and Water: 2021 to 2026 | GOS",
@@ -26,12 +26,6 @@
       "pub_ts": 1797369274.0
     },
     {
-      "title": "Toilet paper, cash and water: What households should have ready for a tech outage",
-      "source": "RNZ",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNblN0SzF2VHRQS0YzbDJPWXBqczFKMzRJazNYdV9LQ3Z1ZFRPcHRCeHBZZ3pUcjRySHktb3VuYmk1RC1ueUh1ZUJucnpGSlFKOUpDY0lXWHhrZkJoYUVFNHBabTBoZXZVUDJYV2hsQjJHMDNja0Z0SVNxSFJXUHI2TUJwT1hOLWdJV0ZGMzNmQjlTUkI1QndmVy05MFZpWG5tbzZBTU1GR3JkbDZNUHpYUkFhNnJ1SkVudkZoUmE5Y3JPUVVlUEFUbnM3VFI?oc=5",
-      "pub_ts": 1797309576.0
-    },
-    {
       "title": "Hacks on water facilities more widespread than previously thought, new research finds",
       "source": "NPR",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGhzLXBQWWx1S285aWQzd3RPX2dueWNUaUpMb2ZkZzdwcFdIRFJUMEVwTXZyN2JsOEJBYVRhaEtWQmZ2blNnb0I1NHZLclB2aXpkaVRPZDJjX1JWMVJTMmV1T2w5amJlZ0tkY1ZFOEJ0eTlkWHhEZExMT3FZa2VpbFdVT1ZsMi1TeUE?oc=5",
@@ -44,10 +38,16 @@
       "pub_ts": 1796803200.0
     },
     {
-      "title": "Cybersecurity News: Canada AI breach, Iran targets US water, Ghana banks disrupted",
-      "source": "CISO Series",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWER1ZEU2Q0wyUHpPelh1V2ZLOUNKRnVrdDZXM0Mxc3NYamRDYVpadXBwN0d5ZTZRSnlIZngzZGROQkxFd1MtY18yWWk5c3A1U3RkTDlCUU9qamlmYUJLY0FvczVDNmdiZTM2UTdld1lwNkVUbTY0bGtaWWdZWHBQc19ucGtEZnVSTGNUNFlmWTg1MWNHekF2Tmk1REplaVh5MkhfU1ZB?oc=5",
-      "pub_ts": 1796198400.0
+      "title": "Booba ransomware spreads from water plant to local government network",
+      "source": "SC Media",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdklGRG9hUEVUcjdYUVNQMmJSNWd0NnRyVGZxMjlPRlUtcWVQd0piRTBmc0xvT2wySnpza3RwMHhMMFhyN3U2QWs0NC1HUTBvRllUOVFBcEdTcDEzdmlKNzdyRW1UX19NeXpfaHhhOFpudGlRN3Eta0dDMDhzZjE1Vi11eGgxTUk0OHJpTEdwcU9JUmtocHZ2ZmhXcXpnWDJi?oc=5",
+      "pub_ts": 1796025600.0
+    },
+    {
+      "title": "San Luis Obispo maintains do-not-drink notice after water tank intrusion",
+      "source": "WaterWorld",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVFJdDMwd3E3NkNoT2RyaUpoSXA4Z1pZcXNRdUY0V3E0TU9qS0xpV3NLUU84eEFGODVWRV9ENXA3a19INHQ3VWVjX0RULVU1aVRiX1RfdUk5dnJiM3V5NENYdkVlaVZwYVpkc3JCODRqdTk4QXhXVnN4UHdSRnh2R3JrWDlIS0xSZ2psLWFBX0U4Qi1qbE5Ya2Y4dlduWmJVWktHcW9XcW9oempXNjl2TnBiRUs0RmNOSk9ERUlDVmthdm5zMmFuUm1WTGJHNTlEbE5Ndw?oc=5",
+      "pub_ts": 1795781664.0
     }
   ]
 }
