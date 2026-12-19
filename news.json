@@ -1,6 +1,12 @@
 {
-  "generated_at": 1797709699.1776993,
+  "generated_at": 1797721145.5075462,
   "articles": [
+    {
+      "title": "Why are US water systems so easy to hack? Exposed controllers, small utilities and weak rules",
+      "source": "Nacionale",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmFfSG9reGNHR0xJNHd2TkwxVkh4VUpGeTVaVlVGTDNQTVVYWTdSNzN4c0R6YkJrc0tLRmxhbVVOOTl2VnEzcGwzU083V2EtcjEtMjN5VWd0endnZVBzVUtwUDZoYnAyZGg5WFAwbE50ZVhUUC1jVVF0ZFhTaGFuc05fSHZ4WXBVTkxhRUp0MVFURXQwWFhKREJUeFc2WDNEUk40c1h4Qy15QzFJTXpLVg?oc=5",
+      "pub_ts": 1797717365.0
+    },
     {
       "title": "New Cyberweapon TURNTAG Hits US Water Systems: Is Iran Behind It, and Is It an Act of War?",
       "source": "Diplomacy and Law",
@@ -17,13 +23,7 @@
       "title": "2 New Jersey municipal water systems targeted in cyberattacks",
       "source": "ABC News",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVplRHF2Q2JkdmtpZHpTbUZFMlhPXzYyLURsVW9mbE03d0IxcThQNWl3Nkh0VHoxSDMtaDkxdmRpRlA5XzhjbG1WSnJjaG9Sbi01YjVhVFpueUY4Wnk1TFlIWGxaNFpOak5hOUdDWDlHOWF0U19WOXhtUlhRZU41UThaLTdTX3U2VVhhNXpRMzFrUDRwQnhTang5bUZxRktad2fSAacBQVVfeXFMUE1reGhLS3gtazQ0QmdvUHdreWxnZktXLTlvbE5TVzR6OEpzUXJzN2dVUzdnTXpNRHdaUGZGX0F4WWp4Qm05RS0zNUxwejJXa1VhTnh5OVBBQTN2UGRKWmowMm84bmhxSW0tdVVQVUlkd1lPX2tsakFvWDdjWmJnX3BxQlp2RHp3YjJrUFY0QW8tN3F3cTZwM3FWMXAxY2ZHc3l2T2lZbVE?oc=5",
-      "pub_ts": 1797598155.0
-    },
-    {
-      "title": "At least 12 states face cyberattacks on their water systems, sources say",
-      "source": "ABC News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWtBaEpyZlBiQmtRT25NRWJ0RnNOSmdNVDN0V2hSdG9nSFV5OUhfUzh4ZnJNU3F6eXZhUy1EM2ZTU2pmYlpHUGxYeEhhTWFtSElTMTFtamlLZGFyeEJJVk41V1pLUEQtQXZpNGtoUGprX3FNMkl3S3FwbUthVkVjOXJ6eVVpM3hDckpnclZJeXpiamdaMXfSAZsBQVVfeXFMT01wLUJCeTF5MXpBRWh1UXg5SFlhUDdRYmZYVFVkcjI5bVltdEh5TlkwV1FMLV91REt5djJSeUxNb3A4ZXJuVWhrZGNlSWxRTmpQbHFldm1TYk41dGdvT0FuQTBHbE96bENKaDRWWWc1QUxEV0xlM0ZQT05aakZ1MnNIbG9feTZnUUp3SVJPVVdNaWJnZVNDZlVtUEE?oc=5",
-      "pub_ts": 1797579402.0
+      "pub_ts": 1797613698.0
     },
     {
       "title": "Cyberattacks on US Energy and Water: 2021 to 2026 | GOS",
@@ -44,10 +44,10 @@
       "pub_ts": 1797369274.0
     },
     {
-      "title": "NRW identifies cause of employee data breach",
-      "source": "Water Magazine",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSGc5eV96c1drNUFNNmhZRTJQdGR0R3FjQkpHZXNXU2syb1dDRXdGR3I2SHE2UnRvbXlaU2tqSlEybEMxdzg5T1NkRWF3SWRBSXJCVnF1YzUtU3NhOW5uUDFORWhtMnhfVGhZM0ctNzdyMUpOYVM1ZVBoQTA5WjQ1SWZGS2hMVzRMdXRzeXlfTE9VUQ?oc=5",
-      "pub_ts": 1796961300.0
+      "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+      "source": "NPR",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGhzLXBQWWx1S285aWQzd3RPX2dueWNUaUpMb2ZkZzdwcFdIRFJUMEVwTXZyN2JsOEJBYVRhaEtWQmZ2blNnb0I1NHZLclB2aXpkaVRPZDJjX1JWMVJTMmV1T2w5amJlZ0tkY1ZFOEJ0eTlkWHhEZExMT3FZa2VpbFdVT1ZsMi1TeUE?oc=5",
+      "pub_ts": 1796803200.0
     }
   ]
 }
