@@ -1,12 +1,6 @@
 {
-  "generated_at": 1797809330.9102516,
+  "generated_at": 1797830905.858575,
   "articles": [
-    {
-      "title": "Water Corporation website down: WA online services pulled amid cyberattack fears after Woolworths, Aldi hacks",
-      "source": "The West Australian",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPYmgtM0ZqU3RnWnN5RW9sMFpZS2lGbG5rTWVTUWJmNXBOSE5KakVTZ0NIRjROZjdVaGoxa3JVR3JKNmhrbWREQ2JfWHZYOXYyQzd4ZTJHV3FZZktDa2VlVkpjSFdROUNmTEV1cExVa2VOSV9uWjNrQUVKMUI5b3VFN1M0TUY0SUllNUsyS3hSUENlNkdUMjN1XzlNRWEtMTB0MGk2ZzNpeC0tLVZTMTJRa21Ia1BSOW5Id01pcVZrS3VYMVJkQm04UEVhUGRDdXdpUXRkRExxanVXZzJIVm9QQzdsMkN3M1ZQRVZSNzZwS2l6N3dsR3lmS2Vn0gH_AUFVX3lxTFBoTm9Xci0xR1UtMF9jTWllSDExS2JQMWx2aWhaMzZsM3BrN0Q1eWg5UF9tb1hQT2t4YlFMamJxd2NKYUJ5SEhEdG4xQXBTQ2gwT0Y1bUhhbFc0N1NzXzg5UlY1VmgxVGwwbHkwV3dHUkRob2NWaVZZaEROYWhTZTFoN2lzQzRobmlRcFlwREFhWW9LcmtMMC1wUkNjRzFIbzhIbUZ0RmV5SXc3MkxXMWZkd194eDJmVzhQdGJoNjUydWhMenYxYTg5YWs2STBtSlZyN0g4Z1Z5RzEwQ0hhdWJ0a1pqMEpxcmdVZjUzS0YyN05PRzBQcGtMVmUzYXJtTQ?oc=5",
-      "pub_ts": 1797760260.0
-    },
     {
       "title": "New Cyberweapon TURNTAG Hits US Water Systems: Is Iran Behind It, and Is It an Act of War?",
       "source": "Diplomacy and Law",
@@ -18,6 +12,12 @@
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkxERGtDTzFJajE1ZU1pc0Y2QV9iUTBMQlBTTG11RjBrVUE4c0oyc3l4VURBbXljYWg4SlRkV3k2YTJoUDljZFh6RkxXSHVPSC01SS1EQ0VsdVhiYkVYMVBVTnNfTXI0ZzlYQmhKLW5Qd25PME4wMXRHX05Odnl4Mk5hVFlmS2RpMlR2NS1TcTBZVWRtb3JDQnI0WlhEZw?oc=5",
       "pub_ts": 1797727500.0
+    },
+    {
+      "title": "At least 12 states face cyberattacks on their water systems, sources say",
+      "source": "ABC News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWtBaEpyZlBiQmtRT25NRWJ0RnNOSmdNVDN0V2hSdG9nSFV5OUhfUzh4ZnJNU3F6eXZhUy1EM2ZTU2pmYlpHUGxYeEhhTWFtSElTMTFtamlLZGFyeEJJVk41V1pLUEQtQXZpNGtoUGprX3FNMkl3S3FwbUthVkVjOXJ6eVVpM3hDckpnclZJeXpiamdaMXfSAZsBQVVfeXFMT01wLUJCeTF5MXpBRWh1UXg5SFlhUDdRYmZYVFVkcjI5bVltdEh5TlkwV1FMLV91REt5djJSeUxNb3A4ZXJuVWhrZGNlSWxRTmpQbHFldm1TYk41dGdvT0FuQTBHbE96bENKaDRWWWc1QUxEV0xlM0ZQT05aakZ1MnNIbG9feTZnUUp3SVJPVVdNaWJnZVNDZlVtUEE?oc=5",
+      "pub_ts": 1797718867.0
     },
     {
       "title": "Why are US water systems so easy to hack? Exposed controllers, small utilities and weak rules",
@@ -44,10 +44,10 @@
       "pub_ts": 1797681121.0
     },
     {
-      "title": "Cyberattacks on US Energy and Water: 2021 to 2026 | GOS",
+      "title": "Water System Cyberattacks: Is My Tap Water Safe? | GOS",
       "source": "globaloilshock.com",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MSjk2LVRDOEhtUnlzZkthazRxLVlQOGxYX1ZLU2lDbzZHLU0wcU94SHBaRHNwaGI1dVJIMGZtV1hkVTk5TlhTVFR1YXlDZ19Ra3poczFTVmFZMkE4TzRPS3IzOEg3MXoxSGVBeXliTlhTMXJ2WWlUZ2ZoVQ?oc=5",
-      "pub_ts": 1797536942.0
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXVpMXpXaUV5WVc2TmVXd0xyaDd3TVQ0My1VOXNYX1VINU5ZWkoxenFxZDBHLXd3VWgtOE9YVThPZWRGUVhaMnNMUE1mLTZ1aDZWLTJHdmYxOW1GcjBBMUxLU0c4NXVQOThhaWNDNEMtSzZzS3N5VzM2UGhUUXp4YWtXWHY2QQ?oc=5",
+      "pub_ts": 1797536881.0
     }
   ]
 }
