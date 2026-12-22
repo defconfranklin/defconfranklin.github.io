@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797875545.0253062,
+  "generated_at": 1797905188.8116446,
   "articles": [
     {
       "title": "Water Corporation website down: WA online services pulled amid cyberattack fears after Woolworths, Aldi hacks",
@@ -20,12 +20,6 @@
       "pub_ts": 1797727500.0
     },
     {
-      "title": "At least 12 states face cyberattacks on their water systems, sources say",
-      "source": "ABC News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWtBaEpyZlBiQmtRT25NRWJ0RnNOSmdNVDN0V2hSdG9nSFV5OUhfUzh4ZnJNU3F6eXZhUy1EM2ZTU2pmYlpHUGxYeEhhTWFtSElTMTFtamlLZGFyeEJJVk41V1pLUEQtQXZpNGtoUGprX3FNMkl3S3FwbUthVkVjOXJ6eVVpM3hDckpnclZJeXpiamdaMXfSAZsBQVVfeXFMT01wLUJCeTF5MXpBRWh1UXg5SFlhUDdRYmZYVFVkcjI5bVltdEh5TlkwV1FMLV91REt5djJSeUxNb3A4ZXJuVWhrZGNlSWxRTmpQbHFldm1TYk41dGdvT0FuQTBHbE96bENKaDRWWWc1QUxEV0xlM0ZQT05aakZ1MnNIbG9feTZnUUp3SVJPVVdNaWJnZVNDZlVtUEE?oc=5",
-      "pub_ts": 1797718867.0
-    },
-    {
       "title": "Why are US water systems so easy to hack? Exposed controllers, small utilities and weak rules",
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmFfSG9reGNHR0xJNHd2TkwxVkh4VUpGeTVaVlVGTDNQTVVYWTdSNzN4c0R6YkJrc0tLRmxhbVVOOTl2VnEzcGwzU083V2EtcjEtMjN5VWd0endnZVBzVUtwUDZoYnAyZGg5WFAwbE50ZVhUUC1jVVF0ZFhTaGFuc05fSHZ4WXBVTkxhRUp0MVFURXQwWFhKREJUeFc2WDNEUk40c1h4Qy15QzFJTXpLVg?oc=5",
@@ -44,10 +38,16 @@
       "pub_ts": 1797708823.0
     },
     {
-      "title": "Never-before-seen cyberweapon used in US water system attacks",
-      "source": "The Register",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUE5jSVRIODM2R3JxRmswWnV1VmVfblFKRExpak5EbDdZTVBBSnZOZFVsNzBqcFR2Tmw1Y3ZoaGpNeVZDazByemE5cU40VjRQV19JZWpBcTE0OTkweVFoOEdraUI5cXp1M1NQcU04a2x2OUgta29pWXhGMzJlQnVla2lzZ29OcHc3Qi1QYjRDSmhUVms4cDlUbE93cFRHTlRfS2tvN3hrWUxUMk9QSmZRUFdBZG9fa3Z5?oc=5",
-      "pub_ts": 1797676740.0
+      "title": "Water System Cyberattacks: Is My Tap Water Safe? | GOS",
+      "source": "globaloilshock.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXVpMXpXaUV5WVc2TmVXd0xyaDd3TVQ0My1VOXNYX1VINU5ZWkoxenFxZDBHLXd3VWgtOE9YVThPZWRGUVhaMnNMUE1mLTZ1aDZWLTJHdmYxOW1GcjBBMUxLU0c4NXVQOThhaWNDNEMtSzZzS3N5VzM2UGhUUXp4YWtXWHY2QQ?oc=5",
+      "pub_ts": 1797536881.0
+    },
+    {
+      "title": "Bernalillo residents required to pay estimated water bills until computers restored from cyber attack",
+      "source": "nm.news",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ1hIX0t2SUlORkFpY1BhUHhoMHFISzNrWXhTcU9UM0xrZXF2VG03Q2pmRTYyY0R3SFJZSzJQbmJxd2lNczcwZVVORDRUVURuR3QxbE9wS2Ftc1JWRUpnbHcydERqd1hkMDZBejk5d2dmQURPdEdhNHctMEhPNmdSRGpZMW9NMVNDOWt0QkgtYzlha1hTV0pEcGRTTS0ybDMzNzdHWFZyX3ZJejJrWm0zMFhsbzBmUXpraWUwNGNfalB6VzR1a2haZQ?oc=5",
+      "pub_ts": 1797369274.0
     }
   ]
 }
