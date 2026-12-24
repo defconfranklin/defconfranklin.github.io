@@ -1,6 +1,18 @@
 {
-  "generated_at": 1798126794.414875,
+  "generated_at": 1798146960.996158,
   "articles": [
+    {
+      "title": "Alliance water bills impacted by payment system outage",
+      "source": "Canton Repository",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVlBCeThfaXZJN2c3ZVZlTTFZR2Rub1VSZG01VnVpTXRPeFJBR21lS2ZLa2wySkdNZzhFSUtHOGx0M1lnU3JJbmtGQkVpQTgyV1FvSTA2b0xKRVpYdjVEbEtEMmRsaE02OW43U0pkOVUxMGhHVUx3YkNYQlZ1R1dzaXVvQUdCN1dmOElOTFhJWkQtdnBpVGxYZjBLNF9jdWVjOUpZV1hmQmJWT0p0TFdzNndBSmt3SjdCajY3ZzJZSld6cjBLa3VXdVFDcWMyZmRJXzJ0Y0NfVDVDZw?oc=5",
+      "pub_ts": 1798142880.0
+    },
+    {
+      "title": "CSG says systems hit by cyberattack will return through holiday weekend",
+      "source": "MLQ.ai",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaFdqM1lKMkpxWGIzWUNLVTNVWktvTlRCMEdTakthci1mZWRiNXFpd3pCaWIzT2ZoRk5XNG5yMG5fRlVVcUc0QkhTb0wyRElFTnd5YWJPT0xFWVBCZnZUeXBoaXBYRVRSWHNCSnVuY0hnY09DaVFFUS1jbTFEVGF4aDhDRVpyTmp6ZkluajBqX1BRRmlwMjBJ?oc=5",
+      "pub_ts": 1798124962.0
+    },
     {
       "title": "Red Hook Village Hires Firm to Try to Hack Into Its Drinking Water System to Expose Security Weaknesses",
       "source": "https://www.thedailycatch.org/",
@@ -11,7 +23,7 @@
       "title": "2 New Jersey municipal water systems targeted in cyberattacks",
       "source": "ABC News",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVplRHF2Q2JkdmtpZHpTbUZFMlhPXzYyLURsVW9mbE03d0IxcThQNWl3Nkh0VHoxSDMtaDkxdmRpRlA5XzhjbG1WSnJjaG9Sbi01YjVhVFpueUY4Wnk1TFlIWGxaNFpOak5hOUdDWDlHOWF0U19WOXhtUlhRZU41UThaLTdTX3U2VVhhNXpRMzFrUDRwQnhTang5bUZxRktad2fSAacBQVVfeXFMUE1reGhLS3gtazQ0QmdvUHdreWxnZktXLTlvbE5TVzR6OEpzUXJzN2dVUzdnTXpNRHdaUGZGX0F4WWp4Qm05RS0zNUxwejJXa1VhTnh5OVBBQTN2UGRKWmowMm84bmhxSW0tdVVQVUlkd1lPX2tsakFvWDdjWmJnX3BxQlp2RHp3YjJrUFY0QW8tN3F3cTZwM3FWMXAxY2ZHc3l2T2lZbVE?oc=5",
-      "pub_ts": 1797984600.0
+      "pub_ts": 1798102178.0
     },
     {
       "title": "Can't pay your water bill or town taxes online? The towns and utilities hit by the CSG Forte outage",
@@ -36,18 +48,6 @@
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWpFaWhSZWYxR3hZbFF2R0VCRlpVcnFJRURvcXl6SDdIYXJtMWdwR3NYN0tlU2hpZm1pNHVXSkhfZmMzclFCY05GWkZGU1g2M2JqdTlYLTlhQ1BTck9FQ2pGZDRuRDV2b0dnWkNOTmZkM0lxMDFpd3Fsb015eVNMNmdWR3RWd3JoOUZZb1lQR3ppSjVsVXhOVTdMTXYwd1E1Z1VZakgzNVBUc1NVTkhrZ25WOA?oc=5",
       "pub_ts": 1797708823.0
-    },
-    {
-      "title": "New Cyberweapon TURNTAG Hits US Water Systems: Is Iran Behind It, and Is It an Act of War?",
-      "source": "Diplomacy and Law",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJRmVZaXc5UnpCZ0RpNEV5c05LQkZEcWVxdjBKSUlZRXZvVXctcE1uNzJDX2ZFN0pHZVVDaURmbmJuWkpBU1NfUmJicXE0a2hBdVcyNGI1UDBNYlU0Qjhkd3ln?oc=5",
-      "pub_ts": 1797706845.0
-    },
-    {
-      "title": "Water system cyberattacks:",
-      "source": "globaloilshock.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXVpMXpXaUV5WVc2TmVXd0xyaDd3TVQ0My1VOXNYX1VINU5ZWkoxenFxZDBHLXd3VWgtOE9YVThPZWRGUVhaMnNMUE1mLTZ1aDZWLTJHdmYxOW1GcjBBMUxLU0c4NXVQOThhaWNDNEMtSzZzS3N5VzM2UGhUUXp4YWtXWHY2QQ?oc=5",
-      "pub_ts": 1797667200.0
     }
   ]
 }
