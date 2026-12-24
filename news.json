@@ -1,11 +1,11 @@
 {
-  "generated_at": 1798092449.1522064,
+  "generated_at": 1798126794.414875,
   "articles": [
     {
       "title": "Red Hook Village Hires Firm to Try to Hack Into Its Drinking Water System to Expose Security Weaknesses",
       "source": "https://www.thedailycatch.org/",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWE1yZms3M3RvOHhJZU85MmFEQ0czdE5NWjhBa0VNb0ZNSFZhVE84R25HQVNyRm9QTzZYTmNPRFptMFJ2enlWZVhKYTBQLTFTTTJaUjJqZ0JTWE55WGpkZXpsQUx6a24wRkxTSTNWVHlQSnRFMG1aYlBKdkJQa056cWdGWEQ3ZUlaWml6WkFWT2JaM0JLazFqZTZMNkl2RzlLSEFEWWd1UlpGOXpBLWU2eDZIWG5oWmQxQldyYQ?oc=5",
-      "pub_ts": 1798065698.0
+      "pub_ts": 1798107909.0
     },
     {
       "title": "2 New Jersey municipal water systems targeted in cyberattacks",
@@ -18,12 +18,6 @@
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSGpjVzNGUjRJNlBZZG0wM3dXajEtczlLTlNZVHN0cEJOLVU4VDZ2YkRPOXZ0S21QNGZuelZuQVktZDRQWjMtelRUTndhamlUVHdkb1NjdTNyVE14UXM3VnFxVzFCeGUta2RWTVJweElDM056bnZ3ZEtYRjM1QWxWcjdNSHEwaEtGU3NSVkF4V3JFZy01YkthUFZJRFRtb3oxbDZVUVFhWVVfTm9kdEV0SEhhT3RaaDg?oc=5",
       "pub_ts": 1797881735.0
-    },
-    {
-      "title": "Was the Turntag malware written by AI? Dragos says likely, but people ran the water hacks",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTkxERGtDTzFJajE1ZU1pc0Y2QV9iUTBMQlBTTG11RjBrVUE4c0oyc3l4VURBbXljYWg4SlRkV3k2YTJoUDljZFh6RkxXSHVPSC01SS1EQ0VsdVhiYkVYMVBVTnNfTXI0ZzlYQmhKLW5Qd25PME4wMXRHX05Odnl4Mk5hVFlmS2RpMlR2NS1TcTBZVWRtb3JDQnI0WlhEZw?oc=5",
-      "pub_ts": 1797727500.0
     },
     {
       "title": "Why are US water systems so easy to hack? Exposed controllers, small utilities and weak rules",
@@ -48,6 +42,12 @@
       "source": "Diplomacy and Law",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJRmVZaXc5UnpCZ0RpNEV5c05LQkZEcWVxdjBKSUlZRXZvVXctcE1uNzJDX2ZFN0pHZVVDaURmbmJuWkpBU1NfUmJicXE0a2hBdVcyNGI1UDBNYlU0Qjhkd3ln?oc=5",
       "pub_ts": 1797706845.0
+    },
+    {
+      "title": "Water system cyberattacks:",
+      "source": "globaloilshock.com",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXVpMXpXaUV5WVc2TmVXd0xyaDd3TVQ0My1VOXNYX1VINU5ZWkoxenFxZDBHLXd3VWgtOE9YVThPZWRGUVhaMnNMUE1mLTZ1aDZWLTJHdmYxOW1GcjBBMUxLU0c4NXVQOThhaWNDNEMtSzZzS3N5VzM2UGhUUXp4YWtXWHY2QQ?oc=5",
+      "pub_ts": 1797667200.0
     }
   ]
 }
