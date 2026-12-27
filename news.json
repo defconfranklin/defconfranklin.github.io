@@ -1,11 +1,17 @@
 {
-  "generated_at": 1798384628.40352,
+  "generated_at": 1798403881.138614,
   "articles": [
     {
       "title": "2 New Jersey municipal water systems targeted in cyberattacks",
       "source": "ABC News",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOVplRHF2Q2JkdmtpZHpTbUZFMlhPXzYyLURsVW9mbE03d0IxcThQNWl3Nkh0VHoxSDMtaDkxdmRpRlA5XzhjbG1WSnJjaG9Sbi01YjVhVFpueUY4Wnk1TFlIWGxaNFpOak5hOUdDWDlHOWF0U19WOXhtUlhRZU41UThaLTdTX3U2VVhhNXpRMzFrUDRwQnhTang5bUZxRktad2fSAacBQVVfeXFMUE1reGhLS3gtazQ0QmdvUHdreWxnZktXLTlvbE5TVzR6OEpzUXJzN2dVUzdnTXpNRHdaUGZGX0F4WWp4Qm05RS0zNUxwejJXa1VhTnh5OVBBQTN2UGRKWmowMm84bmhxSW0tdVVQVUlkd1lPX2tsakFvWDdjWmJnX3BxQlp2RHp3YjJrUFY0QW8tN3F3cTZwM3FWMXAxY2ZHc3l2T2lZbVE?oc=5",
       "pub_ts": 1798172806.0
+    },
+    {
+      "title": "SUEZ hack: at least 24 water services suspended in France",
+      "source": "French Breaches",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVU5NcDlZYVdSbWN3OTBWaEkxU2IzWEpoWklrRkJWY1MxQnU4VzVDQ2U5Tkc0OTUyZWpJZ0VBNlpQSFQ4Yjl0Sk9uTXN0bUJyVXhNODMzWlZ1ekM4UVNONGd3RmJHSWhWeEQwbHFEOGlRNVp0OXZmQ0ppZVhmRE5PcUtNX0p1eXg3a05NT2pCd1pEQmxzS2hVYWwxZklJdG9xS0JF?oc=5",
+      "pub_ts": 1798164060.0
     },
     {
       "title": "Alliance water bills impacted by payment system outage",
@@ -20,6 +26,18 @@
       "pub_ts": 1798107909.0
     },
     {
+      "title": "The Biggest Threat From A.I. May Be to the Infrastructure of Daily Life",
+      "source": "The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM1VMblJZWHhSVHRzdHoxX2UwWlBDM0xFUGxQWmZXSG1uSEUzN3ZQZTM1QWEwUUx6VGVxRHNJNWtBWnJZVWQ2WHpwQUxFMk4zVWZnUHQ5TTkwb3JHdmZkSXRweFNpanZwUGkwb2NuRUh0eUFWazdGOXZpSXplbHlneGRuMC1FZTEz?oc=5",
+      "pub_ts": 1798020110.0
+    },
+    {
+      "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
+      "source": "The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZWNBYm1WMTJpOVZlbElHYk10NzZpTGljcjJuOW90OEd3LWN6VEJSZVM0cTdlNHpmMDdDM0V0SFdVbWdlTXBKb0hIY253RlpNWnQ2bGtUbHc4UjhETFM5RXhLeWpuNENMZVJFcmJHdFByUnBNR1ZhbmtveXhEUDd5Z2ZQbEJYUzVNR1BwZm15eVM0N0JLdkRXcUM2WGMxYUFDdENydA?oc=5",
+      "pub_ts": 1797944520.0
+    },
+    {
       "title": "Why are US water systems so easy to hack? Exposed controllers, small utilities and weak rules",
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmFfSG9reGNHR0xJNHd2TkwxVkh4VUpGeTVaVlVGTDNQTVVYWTdSNzN4c0R6YkJrc0tLRmxhbVVOOTl2VnEzcGwzU083V2EtcjEtMjN5VWd0endnZVBzVUtwUDZoYnAyZGg5WFAwbE50ZVhUUC1jVVF0ZFhTaGFuc05fSHZ4WXBVTkxhRUp0MVFURXQwWFhKREJUeFc2WDNEUk40c1h4Qy15QzFJTXpLVg?oc=5",
@@ -30,24 +48,6 @@
       "source": "Diplomacy and Law",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJRmVZaXc5UnpCZ0RpNEV5c05LQkZEcWVxdjBKSUlZRXZvVXctcE1uNzJDX2ZFN0pHZVVDaURmbmJuWkpBU1NfUmJicXE0a2hBdVcyNGI1UDBNYlU0Qjhkd3ln?oc=5",
       "pub_ts": 1797706845.0
-    },
-    {
-      "title": "Water system cyberattacks:",
-      "source": "globaloilshock.com",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaXVpMXpXaUV5WVc2TmVXd0xyaDd3TVQ0My1VOXNYX1VINU5ZWkoxenFxZDBHLXd3VWgtOE9YVThPZWRGUVhaMnNMUE1mLTZ1aDZWLTJHdmYxOW1GcjBBMUxLU0c4NXVQOThhaWNDNEMtSzZzS3N5VzM2UGhUUXp4YWtXWHY2QQ?oc=5",
-      "pub_ts": 1797667200.0
-    },
-    {
-      "title": "Have hackers attacked US water systems before? Yes, in Pennsylvania in 2023 and Texas in 2024",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU2lfWG5uM1d1OF9EVGt2LVRRNUswQ2x3MmJ3Rlc0TlBLZ2RhaHhmS3ZnTlRBbEZ0ODZyNF9HSUx4aTNMb05iV2wtSWIzTmY3VHNzOXhDV1I1NGxzTkRUb0tvUDh0MFRLdUluZThocnZRTy1nN2JzMEpwYnNhSndBWGVOV3FZSFZpcjhETkpxYmU1RmFmQVFZalg4LU5EenUxTXBpemtjcjRzZ1dUWlFEWHV4WWt1b3BGUlE?oc=5",
-      "pub_ts": 1797667200.0
-    },
-    {
-      "title": "Who are CyberAv3ngers, and is Iran behind the US water system hacks?",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWpFaWhSZWYxR3hZbFF2R0VCRlpVcnFJRURvcXl6SDdIYXJtMWdwR3NYN0tlU2hpZm1pNHVXSkhfZmMzclFCY05GWkZGU1g2M2JqdTlYLTlhQ1BTck9FQ2pGZDRuRDV2b0dnWkNOTmZkM0lxMDFpd3Fsb015eVNMNmdWR3RWd3JoOUZZb1lQR3ppSjVsVXhOVTdMTXYwd1E1Z1VZakgzNVBUc1NVTkhrZ25WOA?oc=5",
-      "pub_ts": 1797667200.0
     }
   ]
 }
