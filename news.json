@@ -1,6 +1,18 @@
 {
-  "generated_at": 1798547161.7087014,
+  "generated_at": 1798582320.9715142,
   "articles": [
+    {
+      "title": "Shawnee, Oklahoma, confirms ransomware attack on city systems",
+      "source": "Hacked.com",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1US0d5LThYRmtoNnh5MnFQYXdwcDV0NXFtYzJoeFM1alNzdFdoWGhzMHFyZHFEckxycjJ2eHdmZGpEbG5EenB6dDR1R01iYVZKZmdWU09WeVhpdDJFZkZPRElDQnlaOFI5N2ZhV0lXeXJmV09y?oc=5",
+      "pub_ts": 1798570032.0
+    },
+    {
+      "title": "SUEZ suspends its French water customer websites after a cyberattack",
+      "source": "Smart Water Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVld3eGUwZldDdk9wanBWSXB4eUd6TUJoeVUyNXBLSHVQdV82dWZUY1hQZ3R5RXhQSk8yZTctNlVKN2x6V1VPVUdENTNWdDQxUllZRnRTNkR3QlZOUFhZbm42NFZON1FaQUFBbUh6RWNjUkx5VldodFM0aEQxejZtX19jczRuLUR6NmVRNXgzVjRRcnJxWF9YVzRYN1VlVjg3eVlNcGV2LUVFVzVabmVYN3l4aw?oc=5",
+      "pub_ts": 1798547649.0
+    },
     {
       "title": "SUEZ hack: at least 24 water services suspended in France",
       "source": "French Breaches",
@@ -35,18 +47,6 @@
       "title": "Why are US water systems so easy to hack? Exposed controllers, small utilities and weak rules",
       "source": "Nacionale",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmFfSG9reGNHR0xJNHd2TkwxVkh4VUpGeTVaVlVGTDNQTVVYWTdSNzN4c0R6YkJrc0tLRmxhbVVOOTl2VnEzcGwzU083V2EtcjEtMjN5VWd0endnZVBzVUtwUDZoYnAyZGg5WFAwbE50ZVhUUC1jVVF0ZFhTaGFuc05fSHZ4WXBVTkxhRUp0MVFURXQwWFhKREJUeFc2WDNEUk40c1h4Qy15QzFJTXpLVg?oc=5",
-      "pub_ts": 1797667200.0
-    },
-    {
-      "title": "Have hackers attacked US water systems before? Yes, in Pennsylvania in 2023 and Texas in 2024",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU2lfWG5uM1d1OF9EVGt2LVRRNUswQ2x3MmJ3Rlc0TlBLZ2RhaHhmS3ZnTlRBbEZ0ODZyNF9HSUx4aTNMb05iV2wtSWIzTmY3VHNzOXhDV1I1NGxzTkRUb0tvUDh0MFRLdUluZThocnZRTy1nN2JzMEpwYnNhSndBWGVOV3FZSFZpcjhETkpxYmU1RmFmQVFZalg4LU5EenUxTXBpemtjcjRzZ1dUWlFEWHV4WWt1b3BGUlE?oc=5",
-      "pub_ts": 1797667200.0
-    },
-    {
-      "title": "Who are CyberAv3ngers, and is Iran behind the US water system hacks?",
-      "source": "Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcWpFaWhSZWYxR3hZbFF2R0VCRlpVcnFJRURvcXl6SDdIYXJtMWdwR3NYN0tlU2hpZm1pNHVXSkhfZmMzclFCY05GWkZGU1g2M2JqdTlYLTlhQ1BTck9FQ2pGZDRuRDV2b0dnWkNOTmZkM0lxMDFpd3Fsb015eVNMNmdWR3RWd3JoOUZZb1lQR3ppSjVsVXhOVTdMTXYwd1E1Z1VZakgzNVBUc1NVTkhrZ25WOA?oc=5",
       "pub_ts": 1797667200.0
     }
   ]
